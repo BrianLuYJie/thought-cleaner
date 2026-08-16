@@ -7,6 +7,7 @@ dist/
 # 环境变量（含 API Key，禁止提交）
 .env
 .env.*
+!.env.example
 
 # 本地工具（gh CLI 等临时下载物）
 .tools/
